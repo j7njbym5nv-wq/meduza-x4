@@ -1,5 +1,17 @@
 [
  {
+  "id": "meduza-news-20261202-1902",
+  "title": "Медуза · Новости · 02.12 19:02",
+  "author": "30 материалов",
+  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-news-20261202-1902.epub"
+ },
+ {
+  "id": "meduza-articles-20261202-1902",
+  "title": "Медуза · Статьи · 02.12 19:02",
+  "author": "30 материалов",
+  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-articles-20261202-1902.epub"
+ },
+ {
   "id": "meduza-news-20261202-1500",
   "title": "Медуза · Новости · 02.12 15:00",
   "author": "30 материалов",
@@ -150,12 +162,6 @@
   "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-en-20261201-0156.epub"
  },
  {
-  "id": "meduza-news-20261130-2336",
-  "title": "Медуза · Новости · 30.11 23:36",
-  "author": "30 материалов",
-  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-news-20261130-2336.epub"
- },
- {
   "id": "meduza-articles-20261130-1554",
   "title": "Медуза · Статьи · 30.11 15:54",
   "author": "30 материалов",
@@ -172,11 +178,5 @@
   "title": "Медуза · Статьи · 29.11 19:34",
   "author": "30 материалов",
   "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-articles-20261129-1934.epub"
- },
- {
-  "id": "meduza-articles-20261129-1544",
-  "title": "Медуза · Статьи · 29.11 15:44",
-  "author": "30 материалов",
-  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-articles-20261129-1544.epub"
  }
 ]
