@@ -1,5 +1,23 @@
 [
  {
+  "id": "meduza-news-20261209-2019",
+  "title": "Медуза · Новости · 09.12 20:19",
+  "author": "30 материалов",
+  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-news-20261209-2019.epub"
+ },
+ {
+  "id": "meduza-articles-20261209-2019",
+  "title": "Медуза · Статьи · 09.12 20:19",
+  "author": "30 материалов",
+  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-articles-20261209-2019.epub"
+ },
+ {
+  "id": "meduza-en-20261209-2019",
+  "title": "Медуза · Meduza English · 09.12 20:19",
+  "author": "30 материалов",
+  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-en-20261209-2019.epub"
+ },
+ {
   "id": "meduza-news-20261209-1827",
   "title": "Медуза · Новости · 09.12 18:27",
   "author": "30 материалов",
@@ -120,22 +138,10 @@
   "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-en-20261208-1956.epub"
  },
  {
-  "id": "meduza-news-20261208-1753",
-  "title": "Медуза · Новости · 08.12 17:53",
-  "author": "30 материалов",
-  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-news-20261208-1753.epub"
- },
- {
   "id": "meduza-en-20261208-1753",
   "title": "Медуза · Meduza English · 08.12 17:53",
   "author": "30 материалов",
   "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-en-20261208-1753.epub"
- },
- {
-  "id": "meduza-en-20261208-1558",
-  "title": "Медуза · Meduza English · 08.12 15:58",
-  "author": "30 материалов",
-  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-en-20261208-1558.epub"
  },
  {
   "id": "meduza-articles-20261208-0956",
@@ -172,11 +178,5 @@
   "title": "Медуза · Статьи · 06.12 15:43",
   "author": "30 материалов",
   "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-articles-20261206-1543.epub"
- },
- {
-  "id": "meduza-articles-20261206-1344",
-  "title": "Медуза · Статьи · 06.12 13:44",
-  "author": "30 материалов",
-  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-articles-20261206-1344.epub"
  }
 ]
