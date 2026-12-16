@@ -1,5 +1,23 @@
 [
  {
+  "id": "meduza-news-20261216-1337",
+  "title": "Медуза · Новости · 16.12 13:37",
+  "author": "30 материалов",
+  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-news-20261216-1337.epub"
+ },
+ {
+  "id": "meduza-articles-20261216-1337",
+  "title": "Медуза · Статьи · 16.12 13:37",
+  "author": "30 материалов",
+  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-articles-20261216-1337.epub"
+ },
+ {
+  "id": "meduza-en-20261216-1337",
+  "title": "Медуза · Meduza English · 16.12 13:37",
+  "author": "30 материалов",
+  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-en-20261216-1337.epub"
+ },
+ {
   "id": "meduza-news-20261216-1143",
   "title": "Медуза · Новости · 16.12 11:43",
   "author": "30 материалов",
@@ -132,12 +150,6 @@
   "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-news-20261215-1426.epub"
  },
  {
-  "id": "meduza-news-20261215-1247",
-  "title": "Медуза · Новости · 15.12 12:47",
-  "author": "30 материалов",
-  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-news-20261215-1247.epub"
- },
- {
   "id": "meduza-articles-20261215-1247",
   "title": "Медуза · Статьи · 15.12 12:47",
   "author": "30 материалов",
@@ -156,12 +168,6 @@
   "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-articles-20261215-0827.epub"
  },
  {
-  "id": "meduza-en-20261215-0404",
-  "title": "Медуза · Meduza English · 15.12 04:04",
-  "author": "30 материалов",
-  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-en-20261215-0404.epub"
- },
- {
   "id": "meduza-articles-20261214-2023",
   "title": "Медуза · Статьи · 14.12 20:23",
   "author": "30 материалов",
@@ -172,11 +178,5 @@
   "title": "Медуза · Статьи · 14.12 08:34",
   "author": "30 материалов",
   "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-articles-20261214-0834.epub"
- },
- {
-  "id": "meduza-articles-20261213-2154",
-  "title": "Медуза · Статьи · 13.12 21:54",
-  "author": "30 материалов",
-  "url": "https://j7njbym5nv-wq.github.io/meduza-x4/issues/meduza-articles-20261213-2154.epub"
  }
 ]
